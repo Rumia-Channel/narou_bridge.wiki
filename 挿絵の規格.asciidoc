@@ -1,0 +1,20 @@
+ [image](画像ファイル名)
+
+挿絵は、小説が保存されるフォルダをルートフォルダとみて相対的な位置なら規格はなし。
+
+例
+
+ [image](123456_p1.jpg)  
+
+フォルダ構造の例
+
+  data  
+    pixiv  
+      n123456  
+        123456_p1.jpg  
+        cover.png  
+        index.html  
+        info  
+          index.html  
+        raw  
+          raw.json  
