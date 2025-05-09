@@ -10,12 +10,3 @@
   
 　images
     __gB95GBEwyjS0jUJSrsgIPgJ58ufvEq7ekd8IryrqA.png
-  data  
-    pixiv  
-      n123456    
-        cover.png  
-        index.html  
-        info  
-          index.html  
-        raw  
-          raw.json  
