@@ -1,6 +1,6 @@
  [image](画像ファイル名)
 
-挿絵は、小説が保存されるフォルダをルートフォルダとみて相対的な位置なら規格はなし。
+挿絵は、data/images/内に保存されている。  
 
 例
 
@@ -8,9 +8,9 @@
 
 フォルダ構造の例
 
- images  
-   __gB95GBEwyjS0jUJSrsgIPgJ58ufvEq7ekd8IryrqA.png
  data
+   images  
+     __gB95GBEwyjS0jUJSrsgIPgJ58ufvEq7ekd8IryrqA.png
    pixiv
      n123456
        raw
