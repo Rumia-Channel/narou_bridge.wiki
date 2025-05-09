@@ -7,5 +7,6 @@
  [image](__gB95GBEwyjS0jUJSrsgIPgJ58ufvEq7ekd8IryrqA.png)  
 
 フォルダ構造の例
-  images  
-    __gB95GBEwyjS0jUJSrsgIPgJ58ufvEq7ekd8IryrqA.png
+
+ images  
+   __gB95GBEwyjS0jUJSrsgIPgJ58ufvEq7ekd8IryrqA.png
