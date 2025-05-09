@@ -4,14 +4,14 @@
 
 例
 
- [image](123456_p1.jpg)  
+ [image](__gB95GBEwyjS0jUJSrsgIPgJ58ufvEq7ekd8IryrqA.png)  
 
 フォルダ構造の例
-
+　images
+    __gB95GBEwyjS0jUJSrsgIPgJ58ufvEq7ekd8IryrqA.png
   data  
     pixiv  
-      n123456  
-        123456_p1.jpg  
+      n123456    
         cover.png  
         index.html  
         info  
