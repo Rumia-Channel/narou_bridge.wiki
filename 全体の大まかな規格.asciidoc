@@ -16,6 +16,8 @@
     "all_characters": システムで感知できた文字数(非公開も含む) 数値,  
     "type": "novel|comic のいずれか"
     "serialization" : "短編|連載中|完結済 のいずれか",
+    "tags": シリーズでのタグ リスト,
+    "all_tags": シリーズ内のエピソード全ても含めたタグ(tagsとの重複もOK) リスト,
     "createDate": "小説の作成日時 ISO 8601 JST(UTC+9)形式",  
     "updateDate": "小説の改稿日時 ISO 8601 JST(UTC+9)形式",  
     "episodes": {  
@@ -24,7 +26,8 @@
             "chapter": "第n話のチャプター" (チャプター分けされない場合は null),  
             "title": "第n話のタイトル",  
             "textCount": 第n話の文字数 数値,  
-            "introduction": "第n話の前書き",  
+            "introduction": "第n話の前書き",
+            "tags" エピソードに指定されたタグ リスト:
             "text": "第n話の本文",  
             "postscript": "第n話のあとがき",  
             "createDate": "第n話の作成日時 ISO 8601 JST(UTC+9)形式",  
